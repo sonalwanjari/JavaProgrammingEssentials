@@ -9,7 +9,7 @@ public class ProgramsRunner {
         System.out.println("======= CALLING MAIN FUNCTIONS =======");
 
         System.out.println("\n-------[ Patterns & Series ]-------");
-        PatternsUtilities.getFibonacci(8);
+        PatternsUtilities.getFibonacci(2);
 
         System.out.println("\n\n2) Inverted Triangle: ");
         PatternsUtilities.getArea(2);
