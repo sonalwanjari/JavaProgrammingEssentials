@@ -11,8 +11,9 @@ public class ProgramsRunner {
         System.out.println("\n-------[ Patterns & Series ]-------");
         PatternsUtilities.getFibonacci(8);
         System.out.println("Git test");
-        System.out.println("Change from main branch");
 
+        System.out.println("Change from main branch");
+//keeping only main branch
 
         System.out.println("\n\n2) Inverted Triangle: ");
         PatternsUtilities.getArea(2);
